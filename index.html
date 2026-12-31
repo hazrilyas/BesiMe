@@ -903,6 +903,9 @@
         document.getElementById('printTimestamp').textContent = new Date().toLocaleString('en-GB');
         const printableForm = document.getElementById('printableForm');
         printableForm.classList.remove('hidden');
+        printableForm.scrollIntoView({ behavior: 'smooth' });
+    }
+
     // 7 spacious monitoring columns: Interval, Time, BP, HR, FHR, ADR, Initial
     function getMonitorCols(intervalLabel = '') {
         return `
