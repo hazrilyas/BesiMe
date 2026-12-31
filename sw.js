@@ -1,4 +1,4 @@
-const CACHE_NAME = 'iron-calc-v10'; // Bumped version to trigger update
+const CACHE_NAME = 'iron-calc-v11'; // Bumped version to trigger update
 const urlsToCache = [
   './',
   './index.html',
